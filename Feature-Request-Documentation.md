@@ -1,8 +1,9 @@
-**Stakeholders**
+## Stakeholders
 * People/Communities
 * NGOs - Working for Communities or working directly with Government  
 * Government - Government agency representing Government's response team
 
+## Personas & Actions
 **People/Community Can**:
 * Sign up via email
 * Browse nearby issues without requiring to log in
@@ -48,4 +49,16 @@
   * By location such as city, province/state (future iteration, this might be too hard to break down)
 * See Goal clusters in map of their country -- each goal identified by their SDG goal symbols
 * Change status of report to "Collaborating" -- nothing else
-* Download report for their country containing same information that NGOs can obtain
+* Download report for their country containing the same information that NGOs can obtain
+
+***
+
+
+## Mobile and Web
+* The user should be able to do everything through their mobile app. The user does not need to use the web application. 
+* Government & NGO should be able to do everything from the web application, specifically searching, visualization and reporting. 
+
+## Authentication
+* Should be done using e-mail because report notification can be sent to the e-mail 
+* Can optionally use Facebook - if Facebook is allowed in the country
+* Can optionally use Gmail - if Gmail is allowed in the country
