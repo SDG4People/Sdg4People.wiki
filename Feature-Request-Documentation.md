@@ -41,7 +41,7 @@
   * Issue created date
   * (Optionally) location  
 
-**Government Able To**
+**Government Able To:**
 * Subscribe to get new report notification in their country
 * Search for issues within their country by:
   * By Goal Type
