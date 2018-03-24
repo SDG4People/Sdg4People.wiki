@@ -1,1 +1,6 @@
-Welcome to the Sdg4People wiki!
+**Stakeholders**
+* People/Communities
+* NGOs - Working  
+* Government
+
+
