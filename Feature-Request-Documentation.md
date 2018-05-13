@@ -35,7 +35,7 @@
 * Can download the aggregate report in either csv or json that contains:
   * Title + (Id)
   * Issue Type (Goal Number)
-  * Impact Level (Community, City, State/Province)
+  * Impact Level (Community, City, State_Province, Region, National)
   * Issue Status (Open, Collaborating, Resolved)
   * Date of initial collaboration status change by Government or NGOs to the issue
   * Issue created date
@@ -53,7 +53,6 @@
 
 ***
 
-
 ## Mobile and Web
 * The user should be able to do everything through their mobile app. The user does not need to use the web application. 
 * Government & NGO should be able to do everything from the web application, specifically searching, visualization and reporting. 
@@ -62,3 +61,33 @@
 * Should be done using e-mail because report notification can be sent to the e-mail 
 * Can optionally use Facebook - if Facebook is allowed in the country
 * Can optionally use Gmail - if Gmail is allowed in the country
+
+# Example Report
+``
+{
+  "id": "1",
+  "title": "short title",
+  "description": "longer description of the problem affecting community can be multiple lines and formatted with new lines",
+  "impact_level": "community", //enumerated options [community,city,state,region,national]
+  "goal": "7 - Affordable Clean Energy",
+  "status": "open", // {Open, Collaborating, Resolved}
+  "external_link": "https://www.youtube.com/watch?v=qegUIkizH5w",
+  "timestamp": 152621684000,
+  "reporter": "Super_Reporter",
+  "location": {
+    "country": "United States",
+    "state_province": "North Carolina",
+    "city_town": "Durham",
+    "district": null,
+    "village": null,
+    "app_geo_data_lat": 36.0200850, //only if user give permission to gather geodata
+    "app_geo_data_long": -78.93840460, //only if user give permission to gather geodata
+    "user_input_location": "Duke Forest, 800 White Pine Dr, Durham, NC 27705"
+  },
+  "attached_images": [
+    "uri_link1",
+    "uri_link2",
+    "uri_link3",
+    "uri_link4"
+  ]
+}``
