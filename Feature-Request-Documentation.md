@@ -63,7 +63,7 @@
 * Can optionally use Gmail - if Gmail is allowed in the country
 
 # Example Report
-``
+```json
 {
   "id": "1",
   "title": "short title",
@@ -90,4 +90,4 @@
     "uri_link3",
     "uri_link4"
   ]
-}``
+}```
